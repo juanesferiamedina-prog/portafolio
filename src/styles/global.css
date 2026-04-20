@@ -1,0 +1,107 @@
+/* Estilos globales */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #0d1117;
+  color: #e6edf3;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header nav {
+  background: #161b22;
+  padding: 1rem;
+  display: flex;
+  gap: 2rem;
+}
+
+header nav a {
+  color: #58a6ff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+header nav a:hover {
+  color: #79c0ff;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #0d1117, #1f2937);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #58a6ff;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+/* Botones */
+button {
+  margin: 1rem;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid #58a6ff;
+  background: transparent;
+  color: #58a6ff;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #58a6ff;
+  color: #0d1117;
+}
+
+/* Skills como chips */
+.skills span {
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid #58a6ff;
+  border-radius: 5px;
+  background: #161b22;
+  color: #58a6ff;
+  font-size: 0.9rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #161b22;
+  color: #8b949e;
+  margin-top: 2rem;
+}
+
+/*central container*/
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/*espaciado entre secciones*/
+section {
+    margin: 100px;
+}
+
+/*cards for projects*/
+.card {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/*grid*/
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}

@@ -1,11 +1,26 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "../layouts/Layout.astro";
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Portafolio Tech Juan">
+  <section id="inicio" class="hero">
+    <h1>Juan Feria Medina</h1>
+    <p>IT Architect & Tech Enthusiast</p>
+    <button>Ver Proyectos</button>
+    <button>Contacto</button>
+  </section>
+
+  <section id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <p>Apasionado por la arquitectura de sistemas, Astro y optimización de hardware.</p>
+    <div class="skills">
+      <span>Python</span>
+      <span>JavaScript</span>
+      <span>Astro</span>
+      <span>Docker</span>
+      <span>Kubernetes</span>
+      <span>Nix</span>
+    </div>
+  </section>
 </Layout>
+
