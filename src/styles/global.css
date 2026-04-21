@@ -25,6 +25,15 @@ header nav a:hover {
   color: #79c0ff;
 }
 
+/* Se fija efecto glassmorphism(navbar sticky que se difumina con el fondo al hacer scroll */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(13, 17, 23, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
 /* Hero section */
 .hero {
   text-align: center;
@@ -82,14 +91,21 @@ footer {
 
 /*central container*/
 .container {
-    max-width: 1100px;
+    max-width: 580px;
     margin: 0 auto;
     padding: 0 20px;
 }
 
 /*section spacing*/
 section {
-    margin: 100px;
+    margin: 60px auto;
+    max-width: 720px;
+    padding: 0 20 px;
+}
+
+/*Un divisor elegante entre secciones*/
+section + section {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 /*cards for projects*/
@@ -246,4 +262,13 @@ html {
 
 .card-links a:hover {
   text-decoration: underline;
+}
+
+/* Que las cards se eleven ligeramente al pasar el mouse */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(88, 166, 255, 0.15);
 }
