@@ -60,7 +60,7 @@ button:hover {
 }
 
 /* Skills como chips */
-.skills span {
+.skills .chip {
   display: inline-block;
   margin: 0.5rem;
   padding: 0.5rem 1rem;
@@ -87,7 +87,7 @@ footer {
     padding: 0 20px;
 }
 
-/*espaciado entre secciones*/
+/*section spacing*/
 section {
     margin: 100px;
 }
@@ -109,4 +109,141 @@ section {
 /*smooth scroll*/
 html {
     scroll-behavior: smooth;
+}
+
+.skills {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+}
+
+.skills img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.tech {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.tech span {
+  display: block;
+  margin-top: 5px;
+  font-size: 14px;
+  color: white;
+}
+
+/* Avatar */
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #58a6ff;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #8b949e;
+}
+
+.location {
+  color: #8b949e;
+  font-size: 0.95rem;
+}
+
+.hero-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.hero-links a {
+  padding: 0.4rem 1rem;
+  border: 1px solid #58a6ff;
+  border-radius: 6px;
+  color: #58a6ff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.hero-links a:hover {
+  background: #58a6ff;
+  color: #0d1117;
+}
+
+/* Timeline experiencia / formación */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.job {
+  border-left: 3px solid #58a6ff;
+  padding-left: 16px;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.job h3 {
+  margin: 0;
+  color: #e6edf3;
+}
+
+.fecha {
+  font-size: 0.85rem;
+  color: #8b949e;
+}
+
+.cargo {
+  color: #58a6ff;
+  font-size: 0.95rem;
+  margin: 4px 0;
+}
+
+/* Cards proyectos */
+.card-img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  object-fit: cover;
+  height: 160px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.card-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.card-links a {
+  color: #58a6ff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.card-links a:hover {
+  text-decoration: underline;
 }

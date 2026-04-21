@@ -4,11 +4,17 @@ import Layout from "../layouts/Layout.astro";
 
 <Layout title="Portafolio Tech Juan">
   <section id="inicio" class="hero">
+    <img src="/foto.jpg" alt="Juan Esteban" class="avatar" />
     <h1>Juan Esteban Feria Medina</h1>
     <p>IT Architect & Tech Enthusiast</p>
-    <button>Ver Proyectos</button>
-    <button>Contacto</button>
-  </section>
+    <p class="location">📍 Medellín, Colombia</p>
+    <div class="hero-links">
+      <a href="mailto:tuemail@gmail.com">✉ Email</a>
+      <a href="/cv.pdf" target="_blank">📄 CV</a>
+      <a href="https://github.com/juanestebanferiamedina" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/juanestebanferiamedina" target="_blank">LinkedIn</a>
+  </div>
+</section>
 
   <section id="sobre-mi">
     <h2>Sobre mí</h2>
@@ -18,48 +24,125 @@ import Layout from "../layouts/Layout.astro";
   <section id="Tecnologías">
     <h2>Tecnologías</h2>
     <div class="skills">
-      <span>Python</span>
-      <span>JavaScript</span>
-      <span>Astro</span>
-      <span>Docker</span>
-      <span>Kubernetes</span>
-      <span>Nix</span>
+  <div class="tech">
+    <img src="https://cdn.simpleicons.org/postgresql" alt="PostgreSQL" width="50" />
+    <span>PostgreSQL</span>
+  </div>
+  <div class="tech">
+    <img src="https://cdn.simpleicons.org/mysql" alt="MySQL" width="50" />
+    <span>MySQL</span>
+  </div>
+  <div class="tech">
+    <img src="https://cdn.simpleicons.org/microsoftsqlserver" width="50">
+    <span>SQL Server</span>
+  </div>
+  <div class="tech">
+    <img src="https://cdn.simpleicons.org/amazonaws" width="50">
+    <span>AWS</span>
+  </div>
+  <div class="tech">
+    <img src="https://cdn.simpleicons.org/docker" alt="Docker" width="50" />
+    <span>Docker</span>
+  </div>
+</div>
+  </section>
+
+  <section id="experiencia">
+    <h2>Experiencia</h2>
+    <div class="timeline">
+
+      <div class="job">
+        <div class="job-header">
+          <h3>COOTRAMED</h3>
+          <span class="fecha">2023 - Actualidad</span>
+        </div>
+        <p class="cargo">Analista de TI</p>
+        <p>Administración de infraestructura tecnológica, soporte a usuarios y gestión de bases de datos en la cooperativa.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <h3>SOMEX S.A.S.</h3>
+          <span class="fecha">2022 - 2023</span>
+        </div>
+        <p class="cargo">Auxiliar TIC</p>
+        <p>Soporte técnico, mantenimiento de equipos y asistencia en proyectos de telecomunicaciones.</p>
+      </div>
+
     </div>
   </section>
 
-  <section id="Experiencia">
-    <h2>Experiencia</h2>
-    <p>Analista de TI en Cooperativa de ahorro y credito COOTRAMED</p>
-    <p>Auxiliar TIC en SOMEX S.A.S.</p>
-  </section>
-  <section id="proyectos">
+<section id="proyectos">
     <h2>Proyectos</h2>
     <div class="grid">
+
       <div class="card">
+        <img src="/proyecto1.png" alt="Proyecto 1" class="card-img" />
         <h3>Proyecto 1</h3>
         <p>Descripción del proyecto 1.</p>
+        <div class="tags">
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">Docker</span>
+        </div>
+        <div class="card-links">
+          <a href="#" target="_blank">🔗 Demo</a>
+          <a href="#" target="_blank">GitHub</a>
+        </div>
       </div>
+
       <div class="card">
+        <img src="/proyecto2.png" alt="Proyecto 2" class="card-img" />
         <h3>Proyecto 2</h3>
         <p>Descripción del proyecto 2.</p>
+        <div class="tags">
+          <span class="chip">AWS</span>
+          <span class="chip">MySQL</span>
+        </div>
+        <div class="card-links">
+          <a href="#" target="_blank">🔗 Demo</a>
+          <a href="#" target="_blank">GitHub</a>
+        </div>
       </div>
+
     </div>
   </section>
 
-  <section id="Formacion">
+
+ <section id="formacion">
     <h2>Formación</h2>
-    <p>Tecnólogo de Telecomunicaciones.</p>
-    <p>Estudiante de 8vo semestre de Ingeniería de Telecomunicaciones.</p>
+    <div class="timeline">
+
+      <div class="job">
+        <div class="job-header">
+          <h3>Instituto Tecnólogico Metropolitano ITM</h3>
+          <span class="fecha">2024 - Actualidad</span>
+        </div>
+        <p class="cargo">Ingeniería de Telecomunicaciones</p>
+        <p>Estudiante de 8vo semestre.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <h3>Instituto Tecnólogico Metropolitano ITM</h3>
+          <span class="fecha">2017 - 2024</span>
+        </div>
+        <p class="cargo">Tecnólogo en Telecomunicaciones</p>
+        <p>Título obtenido con énfasis en redes y sistemas.</p>
+      </div>
+
+    </div>
   </section>
 
 
-  <section id="contacto">
+<section id="contacto">
     <h2>Contacto</h2>
     <p>¡Conectemos! Puedes encontrarme en:</p>
-    <section id="links">
+    <div class="hero-links">
+      <a href="mailto:tuemail@gmail.com">✉ Email</a>
       <a href="https://linkedin.com/in/juanestebanferiamedina" target="_blank">LinkedIn</a>
       <a href="https://github.com/juanestebanferiamedina" target="_blank">GitHub</a>
-    </section>
+    </div>
   </section>
+
 </Layout>
 
