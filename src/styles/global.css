@@ -1,4 +1,6 @@
 /* Estilos globales */
+
+/* Fuente, fondo oscuro, color de texto y espaciado base */
 body {
   font-family: 'Segoe UI', Arial, sans-serif;
   background: #0d1117;
@@ -7,7 +9,7 @@ body {
   line-height: 1.6;
 }
 
-/* Navbar */
+/* Barra de navegación con fondo oscuro y links azules */
 header nav {
   background: #161b22;
   padding: 1rem;
@@ -15,12 +17,14 @@ header nav {
   gap: 2rem;
 }
 
+ 
 header nav a {
   color: #58a6ff;
   text-decoration: none;
   transition: color 0.3s ease;
 }
 
+ 
 header nav a:hover {
   color: #79c0ff;
 }
@@ -34,24 +38,27 @@ header {
   backdrop-filter: blur(12px);
   border-bottom: 1px solid rgba(255,255,255,0.08);
 }
-/* Hero section */
+
+ /* Sección principal con gradiente de fondo y texto centrado */
 .hero {
   text-align: center;
   padding: 4rem 2rem;
   background: linear-gradient(135deg, #0d1117, #1f2937);
 }
 
+/* Título grande en azul */
 .hero h1 {
   font-size: 3rem;
   color: #58a6ff;
 }
 
+/* Párrafo del hero */
 .hero p {
   font-size: 1.2rem;
   margin-top: 0.5rem;
 }
 
-/* Botones */
+/* Botones con borde azul, transparentes, con hover */
 button {
   margin: 1rem;
   padding: 0.8rem 1.2rem;
@@ -68,7 +75,7 @@ button:hover {
   color: #0d1117;
 }
 
-/* Skills como chips */
+/* Chips de tecnologías (estilo badge con borde) */
 .skills .chip {
   display: inline-block;
   margin: 0.5rem;
@@ -80,7 +87,7 @@ button:hover {
   font-size: 0.9rem;
 }
 
-/* Footer */
+/* Pie de página centrado con fondo oscuro */
 footer {
   text-align: center;
   padding: 1rem;
@@ -89,18 +96,18 @@ footer {
   margin-top: 2rem;
 }
 
-/*central container*/
+/* Contenedor central angosto (580px) para centrar contenido */
 .container {
     max-width: 580px;
     margin: 0 auto;
     padding: 0 20px;
 }
 
-/*section spacing*/
+/* Espaciado y ancho máximo (780px) para todas las secciones */
 section {
     margin: 60px auto;
-    max-width: 720px;
-    padding: 0 20 px;
+    max-width: 780px;
+    padding: 0 20px;
 }
 
 /*Un divisor elegante entre secciones*/
@@ -108,73 +115,83 @@ section + section {
   border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
 
-/*cards for projects*/
+/* Tarjeta con borde, bordes redondeados y padding */
 .card {
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 12px;
     padding: 20px;
 }
 
-/*grid*/
+/*orden de los proyectos*/
 .grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
 }
 
-/*smooth scroll*/
+/* Scroll suave al navegar entre secciones */
 html {
     scroll-behavior: smooth;
 }
 
+/* Contenedor horizontal de iconos de tecnología */
 .skills {
   display: flex;
   flex-direction: row;
-  flex-wrap: wrap;
-  gap: 24px;
+  flex-wrap: nowrap;
+  gap: 10px;
   align-items: center;
 }
 
+/* Tamaño uniforme de los iconos */
 .skills img {
-  width: 50px;
-  height: 50px;
+  width: 70px;
+  height: 70px;
   object-fit: contain;
 }
 
+/* Cada icono con su label, en columna centrada */
 .tech {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
+  min-width: 0;
 }
 
+/* Texto debajo del icono */
 .tech span {
   display: block;
   margin-top: 5px;
-  font-size: 14px;
+  font-size: 13px;
   color: white;
+  text-align: center;
+  white-space: nowrap;
 }
 
-/* Avatar */
+/* Foto de perfil circular con borde azul */
 .avatar {
-  width: 120px;
-  height: 120px;
+  width: 155px;
+  height: 155px;
   border-radius: 50%;
   object-fit: cover;
   border: 3px solid #58a6ff;
   margin-bottom: 1rem;
 }
 
+/* Subtítulo del hero en gris */
 .hero-subtitle {
   font-size: 1.2rem;
   color: #8b949e;
 }
 
+/* Texto de ubicación en gris */
 .location {
   color: #8b949e;
   font-size: 0.95rem;
 }
 
+/* Fila de botones del hero (email, CV, GitHub, LinkedIn) */
 .hero-links {
   display: flex;
   gap: 12px;
@@ -183,6 +200,7 @@ html {
   margin-top: 1rem;
 }
 
+/* Estilo de cada botón con borde azul */
 .hero-links a {
   padding: 0.4rem 1rem;
   border: 1px solid #58a6ff;
@@ -193,46 +211,53 @@ html {
   transition: all 0.3s ease;
 }
 
+/* Fondo azul al pasar el mouse */
 .hero-links a:hover {
   background: #58a6ff;
   color: #0d1117;
 }
 
-/* Timeline experiencia / formación */
+/* Contenedor vertical para experiencia y formación */
 .timeline {
   display: flex;
   flex-direction: column;
   gap: 24px;
 }
 
+/* Cada entrada con línea azul a la izquierda */
+
 .job {
   border-left: 3px solid #58a6ff;
   padding-left: 16px;
 }
 
+/* Nombre de empresa y fecha en la misma fila */
 .job-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
+/* Nombre de la empresa */
 .job h3 {
   margin: 0;
   color: #e6edf3;
 }
 
+/* Fecha en gris pequeño */
 .fecha {
   font-size: 0.85rem;
   color: #8b949e;
 }
 
+/* Cargo en azul */
 .cargo {
   color: #58a6ff;
-  font-size: 0.95rem;
+  font-size: 0.98rem;
   margin: 4px 0;
 }
 
-/* Cards proyectos */
+/* Imagen de proyecto con altura fija */
 .card-img {
   width: 100%;
   border-radius: 8px;
@@ -241,6 +266,7 @@ html {
   height: 160px;
 }
 
+/* Fila de chips de tecnologías en las cards */
 .tags {
   display: flex;
   flex-wrap: wrap;
@@ -248,18 +274,21 @@ html {
   margin-top: 10px;
 }
 
+/* Links de Demo y GitHub en las cards */
 .card-links {
   display: flex;
   gap: 12px;
   margin-top: 12px;
 }
 
+/* Estilo de los links */
 .card-links a {
   color: #58a6ff;
   text-decoration: none;
   font-size: 0.9rem;
 }
 
+/* Subrayado al hover */
 .card-links a:hover {
   text-decoration: underline;
 }
